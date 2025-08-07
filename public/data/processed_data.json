@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "total_teens": 1000,
+    "avg_daily_usage": 5.2,
+    "avg_addiction_level": 6.1,
+    "high_addiction_percent": 58.3
+  },
+  "gender_comparison": {
+    "Female": {
+      "Daily_Usage_Hours": 5.4,
+      "Addiction_Level": 6.3,
+      "Anxiety_Level": 5.8,
+      "Depression_Level": 5.2,
+      "Academic_Performance": 75.2
+    },
+    "Male": {
+      "Daily_Usage_Hours": 4.9,
+      "Addiction_Level": 5.8,
+      "Anxiety_Level": 4.9,
+      "Depression_Level": 4.6,
+      "Academic_Performance": 77.8
+    }
+  },
+  "addiction_impact": {
+    "Low": {
+      "Daily_Usage_Hours": 2.8,
+      "Sleep_Hours": 8.2,
+      "Academic_Performance": 82.5,
+      "Anxiety_Level": 3.1,
+      "Depression_Level": 2.9,
+      "Exercise_Hours": 2.8
+    },
+    "Medium": {
+      "Daily_Usage_Hours": 4.9,
+      "Sleep_Hours": 7.1,
+      "Academic_Performance": 76.3,
+      "Anxiety_Level": 5.2,
+      "Depression_Level": 4.8,
+      "Exercise_Hours": 1.9
+    },
+    "High": {
+      "Daily_Usage_Hours": 7.8,
+      "Sleep_Hours": 5.9,
+      "Academic_Performance": 68.7,
+      "Anxiety_Level": 7.4,
+      "Depression_Level": 6.9,
+      "Exercise_Hours": 1.2
+    }
+  }
+}
